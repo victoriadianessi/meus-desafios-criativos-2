@@ -1,0 +1,2 @@
+Quero que a IA gere uma lista de tarefas domésticas para alguém que trabalha 9 horas por dia, 5 dias por semana, de casa, com o objetivo de melhorar a organização do temo e reduzir a procrastinação. Considere o seguinte contexto: rotina de tarefas diária. O conteúdo deve ter formato de lista simples. Evite linguagem técnica.
+
